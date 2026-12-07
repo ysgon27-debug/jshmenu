@@ -186,6 +186,7 @@
       band: '진행 중인 혜택과 웨딩홀 비교견적',
       cols: [
         { title: 'NOW', links: [
+          ['GOOD BYE 2026', 'https://jshwedding.com/goodbye2026'],
           ['진행중인 이벤트', 'https://jshwedding.com/promotion'],
           ['웨딩홀 비교견적', 'https://jweddinghall.com/', true]
         ]},
