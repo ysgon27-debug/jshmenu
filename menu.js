@@ -177,7 +177,7 @@
         ]}
       ],
       cards: [
-        { img: IMG + 'menu_magazine_manager.webp', title: 'Wedding Curator', label: 'MEET THE CURATOR', href: 'https://jshwedding.com/realbride#s2026082637e90e6a09522' },
+        { img: VID + 'real_jin.webp', title: 'Wedding Curator', label: 'MEET THE CURATOR', href: 'https://jshwedding.com/realbride#s2026082637e90e6a09522' },
         { img: IMG + 'menu_magazine.webp', title: 'Wedding Magazine', label: 'READ', href: 'https://jshwedding.com/magazine' }
       ]
     },
